@@ -1,0 +1,18 @@
+# 编译产物
+*.o
+*.obj
+*.exe
+threaded_tree_demo
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Claude
+.claude/
+
+# 构建目录
+build/
